@@ -211,8 +211,8 @@ def domains_from_pae_matrix_paris(
         from python_paris.homogeneous_cut_slicer import best_homogeneous_cut as get_best_cut
         from python_paris.homogeneous_cut_slicer import clustering_from_homogeneous_cut as get_clusters_from_cut
     elif cut_type == "heterogeneous":
-        from python_paris.homogeneous_cut_slicer import best_heterogeneous_cut as get_best_cut
-        from python_paris.homogeneous_cut_slicer import clustering_from_heterogeneous_cut as get_clusters_from_cut
+        from python_paris.heterogeneous_cut_slicer import best_heterogeneous_cut as get_best_cut
+        from python_paris.heterogeneous_cut_slicer import clustering_from_heterogeneous_cut as get_clusters_from_cut
 
     weights = 1/pae_matrix**pae_power
 
